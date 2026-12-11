@@ -1,2 +1,0 @@
-algorithm,runs,best_distance,mean_distance,median_distance,std_distance,mean_runtime,evaluations_per_run,total_evaluations,mean_improvement_pct,best_improvement_pct
-GA,30,844.7614355835191,970.5611709339639,957.5049395536842,56.09119279546094,0.3935756700000638,20000,600000,-12.129761313964417,2.4039895928756514
