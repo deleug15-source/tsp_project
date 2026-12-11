@@ -85,5 +85,5 @@ def test_invalid_budget(dm, bad_budget):
         simulated_annealing(dm, random_seed=0, budget=bad_budget)
 
 def test_minimun_valid_budget_is_two(dm):
-    tour, dist, hist, rt = simulation_annealing(dm, random_seed=0, budget=2)
+    tour, dist, hist, rt = simulated_annealing(dm, random_seed=0, budget=2)
     assert validate_tour(tour) and hist["evaluations"][-1] == 2

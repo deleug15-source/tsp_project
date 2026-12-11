@@ -1,0 +1,2 @@
+algorithm,seed,best_distance,runtime,evaluations,improvement_pct,population_size,tournament_size,crossover_rate,mutation_rate,mutation_method,elitism_count,best_tour
+GA,21,844.7614355835191,0.3911853000008705,20000,2.4039895928756514,80,3,0.85,0.2,inversion,1,"[1, 50, 23, 14, 13, 7, 6, 5, 4, 3, 2, 10, 11, 18, 19, 21, 12, 20, 27, 28, 37, 36, 43, 34, 35, 26, 42, 44, 45, 38, 46, 47, 40, 39, 32, 48, 49, 41, 33, 25, 24, 16, 17, 8, 15, 9, 31, 30, 22, 29]"
