@@ -78,3 +78,12 @@ def test_rotate_to_city1(run):
 def test_invalid_budget(dm):
     with pytest.raises(ValueError):
         simulated_annealing(dm, budget=1)
+      
+@pytest.mark.parametrize("bad_budget" [1, 0, -5])
+def test_invalid_budget(dm, bad_budget):
+    with pytest.raises(ValueError):
+        simulated_annealing(dm, random_seed=0, budget=bad_budget)
+
+def test_minimun_valid_budget_is_two(dm):
+    tour, dist, hist, rt = simulation_annealing(dm, random_seed=0, budget=2)
+    assert validate_tour(tour) and hist["evaluations"][-1] == 2
