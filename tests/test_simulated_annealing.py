@@ -79,7 +79,7 @@ def test_invalid_budget(dm):
     with pytest.raises(ValueError):
         simulated_annealing(dm, budget=1)
       
-@pytest.mark.parametrize("bad_budget" [1, 0, -5])
+@pytest.mark.parametrize("bad_budget", [1, 0, -5])
 def test_invalid_budget(dm, bad_budget):
     with pytest.raises(ValueError):
         simulated_annealing(dm, random_seed=0, budget=bad_budget)
