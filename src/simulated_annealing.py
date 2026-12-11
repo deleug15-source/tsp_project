@@ -30,6 +30,8 @@ def simulated_annealing(dist_matrix, random_seed=0, budget=20000,
                         t0=30.0, t_end=0.5, alpha=None, track_history=True):
   
     n = dist_matrix.shape[0]
+    if int(budget) != budget or budget < 2:
+        raise ValueError("budget must be an integer >= 20""(1 evaluation for the initial tour + at least 1 candidate)")
     if alpha is None:
         alpha = alpha_for_budget(t0, t_end, budget)
     if not (t0 > 0 and 0 < alpha <= 1):
