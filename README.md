@@ -5,17 +5,16 @@ Group project solving the 50-city Symmetric Euclidean Traveling Salesman Problem
 ## Repository Structure
 
 ```text
-├── data/
-│   └── tsp50_cities.csv          # 50-city (x, y) coordinate dataset
-├── src/
-│   ├── utils.py                  # Shared data loader, distance matrix, validator & tour cost
-│   ├── baselines.py              # Random Tour and Nearest-Neighbor baseline solvers
-│   ├── simulated_annealing.py    # Simulated Annealing (SA) metaheuristic solver
-│   ├── genetic_algorithm.py      # Genetic Algorithm (GA) metaheuristic solver
-│   └── evaluate.py               # Multi-run benchmarking and visualization script
-├── tests/
-│   └── test_foundation.py        # Unit tests for dataset, distance matrix & tour validation
-├── README.md                     # Project overview and setup instructions
+├── data/                         # 50-city (x, y) coordinate dataset
+├── results/member4/              # Experiment outputs and comparison figures
+├── src/                          # Core utilities, baselines, SA, and GA modules
+├── tests/                        # Unit tests for foundation and solvers
+├── compare_results.py            # Statistical comparison across algorithms
+├── latihan_GA.py                 # Genetic Algorithm runner script
+├── requirements.txt              # Python package dependencies
+├── run_experiments.py            # Multi-run experiment runner
+├── run_simulated_annealing.py    # Simulated Annealing runner script
+└── visualize_results.py          # Route and convergence plotting script
 ```
 
 ## Setup & Installation
@@ -42,7 +41,9 @@ pip install numpy matplotlib pytest
 
 3. **Run individual metaheuristics or full multi-run evaluation:**
    ```bash
-   python -m src.simulated_annealing
-   python -m src.genetic_algorithm
-   python -m src.evaluate
+   python run_simulated_annealing.py
+   python latihan_GA.py
+   python run_experiments.py
+   python compare_results.py
+   python visualize_results.py
    ```
