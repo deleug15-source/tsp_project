@@ -16,7 +16,6 @@ Group project solving the 50-city Symmetric Euclidean Traveling Salesman Problem
 ├── tests/
 │   └── test_foundation.py        # Unit tests for dataset, distance matrix & tour validation
 ├── README.md                     # Project overview and setup instructions
-└── contribution_log.md           # Team member roles and task breakdown
 ```
 
 ## Setup & Installation
