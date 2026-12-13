@@ -167,18 +167,20 @@ def run_ga(
 
         population = next_population
         distances = next_distances
-        best_history.append(best_distance)
-        mean_history.append(sum(distances) / len(distances))
-        evaluation_history.append(eval_count)
+        if distances:
+            best_history.append(best_distance)
+            mean_history.append(sum(distances) / len(distances))
+            evaluation_history.append(eval_count)
 
     return {
-    "best_tour": best_tour,
-    "best_distance": best_distance,
-    "evaluations": eval_count,
-    "best_history": best_history,
-    "mean_history": mean_history,
-    "evaluation_history": evaluation_history,
-}
+        "best_tour": best_tour,
+        "best_distance": best_distance,
+        "evaluations": eval_count,
+        "best_history": best_history,
+        "mean_history": mean_history,
+        "evaluation_history": evaluation_history,
+    }
+
 
 if __name__ == "__main__":
     import math
