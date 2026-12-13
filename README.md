@@ -10,7 +10,6 @@ Group project solving the 50-city Symmetric Euclidean Traveling Salesman Problem
 ├── src/                          # Core utilities, baselines, SA, and GA modules
 ├── tests/                        # Unit tests for foundation and solvers
 ├── compare_results.py            # Statistical comparison across algorithms
-├── latihan_GA.py                 # Genetic Algorithm runner script
 ├── requirements.txt              # Python package dependencies
 ├── run_experiments.py            # Multi-run experiment runner
 ├── run_simulated_annealing.py    # Simulated Annealing runner script
